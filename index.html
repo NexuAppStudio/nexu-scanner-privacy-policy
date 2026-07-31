@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Nexu Scanner</title>
+<style>
+  :root{
+    --bg:#F6F5F1;
+    --surface:#FFFFFF;
+    --ink:#1C2126;
+    --ink-soft:#4A535A;
+    --accent:#1F4B4E;
+    --accent-soft:#E5EEEE;
+    --border:#E1DFD7;
+    --warn-bg:#FFF3CD;
+    --warn-border:#D9A62B;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:Georgia,'Source Serif Pro','Times New Roman',serif;
+    line-height:1.7;
+    font-size:17px;
+  }
+  h1,h2,h3,.sans,nav,th,.meta,.toc-title,footer{
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  }
+  header.top{
+    background:var(--accent);
+    color:#F3F7F6;
+    padding:44px 24px 36px;
+  }
+  header.top .inner{
+    max-width:760px;
+    margin:0 auto;
+  }
+  header.top .eyebrow{
+    text-transform:uppercase;
+    letter-spacing:.14em;
+    font-size:12.5px;
+    opacity:.75;
+    margin:0 0 10px;
+  }
+  header.top h1{
+    margin:0 0 8px;
+    font-size:32px;
+    font-weight:700;
+    letter-spacing:-.01em;
+  }
+  header.top .meta{
+    font-size:14px;
+    opacity:.85;
+    line-height:1.6;
+  }
+  main{
+    max-width:760px;
+    margin:0 auto;
+    padding:36px 24px 80px;
+  }
+  .summary-card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-left:4px solid var(--accent);
+    border-radius:6px;
+    padding:20px 22px;
+    margin:0 0 32px;
+  }
+  .summary-card p{margin:0;}
+  nav.toc{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:6px;
+    padding:20px 24px;
+    margin:0 0 40px;
+  }
+  nav.toc .toc-title{
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--ink-soft);
+    margin:0 0 12px;
+    font-weight:700;
+  }
+  nav.toc ol{
+    columns:2;
+    column-gap:28px;
+    margin:0;
+    padding-left:18px;
+    font-size:14.5px;
+  }
+  nav.toc li{margin-bottom:7px;break-inside:avoid;}
+  nav.toc a{color:var(--accent);text-decoration:none;}
+  nav.toc a:hover{text-decoration:underline;}
+  section{
+    margin:0 0 38px;
+    padding-top:6px;
+    scroll-margin-top:18px;
+  }
+  section h2{
+    color:var(--accent);
+    font-size:21px;
+    font-weight:700;
+    margin:0 0 14px;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--border);
+  }
+  section p{margin:0 0 14px;}
+  section ul, section ol{margin:0 0 14px;padding-left:22px;}
+  section li{margin-bottom:6px;}
+  .app-meta{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:6px;
+    padding:16px 20px;
+    margin:0 0 30px;
+    font-size:14.5px;
+  }
+  .app-meta div{margin-bottom:4px;}
+  .app-meta code{
+    background:var(--accent-soft);
+    padding:1px 6px;
+    border-radius:3px;
+    font-size:13.5px;
+  }
+  .table-wrap{overflow-x:auto;margin:0 0 16px;}
+  table{
+    border-collapse:collapse;
+    width:100%;
+    font-size:14.5px;
+    background:var(--surface);
+  }
+  th,td{
+    border:1px solid var(--border);
+    padding:10px 12px;
+    text-align:left;
+    vertical-align:top;
+  }
+  th{
+    background:var(--accent-soft);
+    font-weight:700;
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:.03em;
+    color:var(--accent);
+  }
+  tr:nth-child(even) td{background:#FBFBF9;}
+  .need-edit{
+    background:var(--warn-bg);
+    border:1px solid var(--warn-border);
+    border-radius:4px;
+    padding:1px 7px;
+    font-weight:700;
+    font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+    font-size:14.5px;
+  }
+  .edit-banner{
+    background:var(--warn-bg);
+    border:1px solid var(--warn-border);
+    border-radius:6px;
+    padding:14px 18px;
+    margin:0 0 30px;
+    font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+    font-size:14.5px;
+  }
+  a{color:var(--accent);}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  footer{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 24px 60px;
+    color:var(--ink-soft);
+    font-size:13px;
+  }
+  @media (max-width:600px){
+    header.top{padding:32px 18px 28px;}
+    header.top h1{font-size:26px;}
+    main{padding:28px 18px 60px;}
+    nav.toc ol{columns:1;}
+    body{font-size:16px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="inner">
+    <p class="eyebrow">Nexu Scanner</p>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Last updated: July 25, 2026 &nbsp;·&nbsp; Package: app.nexu.scanner &nbsp;·&nbsp; Platform: Android (Google Play)</div>
+  </div>
+</header>
+
+<main>
+
+  <div class="edit-banner">
+    <strong>Before publishing:</strong> replace the highlighted placeholder text in Section 24 (Contact Information) with your real developer/company name and support email. Google Play requires a working contact method in this policy.
+  </div>
+
+  <div class="summary-card">
+    <p>This Privacy Policy describes how the Nexu Scanner Android application ("Nexu Scanner," "the App," "we," "us") handles information when you use it. It was produced from a technical audit of the App's source code, build manifest, and permissions, so it describes what the App actually does rather than a generic template. Where the audit could not confirm something, that is stated explicitly rather than assumed.</p>
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <p class="toc-title">Contents</p>
+    <ol>
+      <li><a href="#s1">1. Introduction</a></li>
+      <li><a href="#s2">2. Information We Collect</a></li>
+      <li><a href="#s3">3. Permissions Used</a></li>
+      <li><a href="#s4">4. How Features Work</a></li>
+      <li><a href="#s5">5. How Data Is Processed</a></li>
+      <li><a href="#s6">6. Local Storage</a></li>
+      <li><a href="#s7">7. Camera Usage</a></li>
+      <li><a href="#s8">8. Gallery Usage</a></li>
+      <li><a href="#s9">9. PDF Processing</a></li>
+      <li><a href="#s10">10. OCR Processing</a></li>
+      <li><a href="#s11">11. QR Scanner</a></li>
+      <li><a href="#s12">12. Barcode Scanner</a></li>
+      <li><a href="#s13">13. File Access</a></li>
+      <li><a href="#s14">14. Third-Party SDKs</a></li>
+      <li><a href="#s15">15. Advertising</a></li>
+      <li><a href="#s16">16. Analytics</a></li>
+      <li><a href="#s17">17. Data Sharing</a></li>
+      <li><a href="#s18">18. Data Retention</a></li>
+      <li><a href="#s19">19. User Rights</a></li>
+      <li><a href="#s20">20. Delete Data</a></li>
+      <li><a href="#s21">21. Security</a></li>
+      <li><a href="#s22">22. Children's Privacy</a></li>
+      <li><a href="#s23">23. Changes</a></li>
+      <li><a href="#s24">24. Contact Information</a></li>
+    </ol>
+  </nav>
+
+  <section id="s1">
+    <h2>1. Introduction</h2>
+    <p>Nexu Scanner is a multi-tool document utility for Android. Based on the audited code, its core functions are: scanning documents and ID cards, scanning QR codes and barcodes, extracting text from images (OCR), and creating, viewing, and sharing PDF files. This policy explains what data these features touch, where that data goes, and what control you have over it.</p>
+    <p><strong>The short version: based on everything found in the audit, Nexu Scanner processes and stores your scans, images, and files locally on your device. No evidence was found of the App uploading your photos, documents, scan history, or extracted text to any server operated by us.</strong> Details, caveats, and the reasoning behind that statement follow below.</p>
+  </section>
+
+  <section id="s2">
+    <h2>2. Information We Collect</h2>
+    <p>Nexu Scanner does not have user accounts, sign-in, or a registration flow — no evidence of any authentication system was found. The App does not ask for your name, email address, phone number, or payment information. The following are the categories of information the audit confirmed the App creates or handles, all of which originate from your own use of the App's tools rather than from external sources:</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th>Category</th><th>What it is</th><th>Where it comes from</th></tr>
+      <tr><td>Photos and images</td><td>Pictures you capture or import of documents, ID cards, or QR/barcodes</td><td>Camera, or images you pick from your device</td></tr>
+      <tr><td>Files and documents</td><td>PDFs and image files the App creates, imports, or lets you manage</td><td>Scanning/import tools and the in-app file manager</td></tr>
+      <tr><td>Scan history</td><td>A local log of QR/barcode scan results</td><td>The QR scanner's history feature</td></tr>
+      <tr><td>Extracted text</td><td>Text pulled from an image via OCR</td><td>The OCR tool</td></tr>
+      <tr><td>App settings</td><td>Basic in-app preferences</td><td>Stored automatically as you use the App</td></tr>
+    </table>
+    </div>
+    <p>We do not collect location data, contacts, call logs, SMS, health data, or financial information — no permissions or code paths for any of these were found anywhere in the audit.</p>
+  </section>
+
+  <section id="s3">
+    <h2>3. Permissions Used</h2>
+    <p>Nexu Scanner's manifest declares six permissions directly. A seventh (INTERNET) is added automatically at build time by a bundled Google library rather than declared by us — see the note below the table.</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th>Permission</th><th>Category</th><th>Why the App uses it</th></tr>
+      <tr><td><code>CAMERA</code></td><td>High sensitivity</td><td>Live camera preview for the in-app QR/barcode scanner, and capturing photos for document/quick-scan features</td></tr>
+      <tr><td><code>WRITE_EXTERNAL_STORAGE</code> (legacy, Android 9 and below only)</td><td>Medium sensitivity</td><td>Saving scanned files to shared storage on older Android versions. No effect on Android 10+, where the App uses scoped storage instead</td></tr>
+      <tr><td><code>ACCESS_WIFI_STATE</code></td><td>Low</td><td>Checking Wi-Fi connection status, used together with the permission below</td></tr>
+      <tr><td><code>CHANGE_WIFI_STATE</code></td><td>Low</td><td>Lets the App configure and connect to a Wi-Fi network when you scan a "Wi-Fi QR code" (a QR code encoding a network name and password)</td></tr>
+      <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Low</td><td>General network connectivity status</td></tr>
+      <tr><td><code>CHANGE_NETWORK_STATE</code></td><td>Low</td><td>Supporting the Wi-Fi-QR connect feature above</td></tr>
+    </table>
+    </div>
+    <p><strong>About the INTERNET permission:</strong> this permission is not written in the App's own source manifest, but it appears in the final compiled app package because a bundled Google library (identified in Section 14) requires it. Its presence means the app package is technically capable of network access, but — as detailed throughout this policy — no code written for this App was found to actually make outbound network calls with your content.</p>
+    <p><strong>About camera and microphone:</strong> only camera access was found. No microphone/audio-recording permission or code exists in this App.</p>
+  </section>
+
+  <section id="s4">
+    <h2>4. How Features Work</h2>
+    <p>Based on the audited code and manifest, Nexu Scanner provides:</p>
+    <ul>
+      <li><strong>Document &amp; ID card scanning</strong> — a guided capture flow (via a bundled Google scanning component) that can also combine a front and back ID card image into a single page.</li>
+      <li><strong>QR code &amp; barcode scanning</strong> — a live camera view that reads QR codes and standard barcodes in real time, plus the option to scan a code from an image already on your device.</li>
+      <li><strong>OCR (text extraction)</strong> — pulls text out of a photo or picked image so you can copy it.</li>
+      <li><strong>PDF tools</strong> — viewing, paging through, and exporting PDF pages as images.</li>
+      <li><strong>File manager</strong> — a local list of your scanned files with rename, delete, share, and detail-view actions.</li>
+      <li><strong>Settings</strong> — app preferences and a "clear all data" control.</li>
+    </ul>
+    <p>Every one of these is a <strong>local, on-device</strong> tool: you supply an image or scan, the App processes it, and the result is kept on your device unless you explicitly share it (Section 13).</p>
+  </section>
+
+  <section id="s5">
+    <h2>5. How Data Is Processed</h2>
+    <p>Two processing paths were found in the audit:</p>
+    <ol>
+      <li><strong>Your own code (Nexu Scanner's Kotlin source):</strong> handles file management, PDF viewing, the Wi-Fi QR connect feature, scan history, and app settings. A full scan of this code found <strong>no outbound network requests</strong> — no API calls, no upload endpoints, no analytics beacons.</li>
+      <li><strong>Bundled Google library components</strong> (used for document scanning, barcode reading, and text recognition — see Section 14): these are designed by Google to run their recognition models <strong>on-device</strong>. Per Google's own published documentation for these components, your images and scanned content are not sent to Google's servers for the recognition task itself; the components may separately contact Google to keep their on-device models updated and to send basic operational diagnostics, which is Google's own SDK behavior rather than something this App's code initiates with your content.</li>
+    </ol>
+    <p>Nothing in the audit indicates a backend server operated by the Nexu Scanner developer.</p>
+  </section>
+
+  <section id="s6">
+    <h2>6. Local Storage</h2>
+    <p>The App stores data in three places on your device, all of which are removed automatically if you uninstall the App or manually clear its data in Android Settings:</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th>Store</th><th>Type</th><th>Holds</th><th>You can delete it by</th></tr>
+      <tr><td>Internal database</td><td>SQLite (Room)</td><td>QR/barcode scan history</td><td>Clearing app data, or an in-app clear-history option</td></tr>
+      <tr><td>SharedPreferences</td><td>Key-value settings file</td><td>App preferences</td><td>Clearing app data</td></tr>
+      <tr><td>App file storage</td><td>Files/cache directories</td><td>Scanned images, generated PDFs</td><td>Deleting files individually in the App's file manager, or clearing app data</td></tr>
+    </table>
+    </div>
+    <p>None of these stores are synced off-device by any code found in the audit.</p>
+  </section>
+
+  <section id="s7">
+    <h2>7. Camera Usage</h2>
+    <p>The App uses your device camera in two ways: a live, in-app camera preview for scanning QR codes and barcodes in real time, and launching your phone's regular camera app to take a photo for quick document capture.</p>
+    <p>Photos you take are saved to the App's local storage (Section 6) for you to view, edit, or share. The audit found no evidence that captured photos are transmitted anywhere automatically. Separately, the document/ID-scanning tool (Section 4) uses a Google-provided scanning screen that, per Google's documentation, uses its own camera permission rather than this App's — you stay in control of which pages are sent back to the App when you finish that flow.</p>
+  </section>
+
+  <section id="s8">
+    <h2>8. Gallery Usage</h2>
+    <p>Nexu Scanner does <strong>not</strong> request broad gallery/media-library read access — no permission for reading your full photo library (<code>READ_MEDIA_IMAGES</code>/<code>READ_MEDIA_VIDEO</code>) was found. Instead, the audit found two narrower, more privacy-preserving patterns:</p>
+    <ul>
+      <li><strong>Saving to your gallery:</strong> when you export a scan or PDF page as an image, the App adds it to your device's Photos/Gallery app.</li>
+      <li><strong>Picking a file you choose:</strong> features like "import QR from image" or "pick image for OCR" open the system's file/photo picker, where you select a specific file — the App does not get a standing list of your other photos through this.</li>
+    </ul>
+  </section>
+
+  <section id="s9">
+    <h2>9. PDF Processing</h2>
+    <p>The App can generate PDFs from scanned pages, view them with page navigation, and export individual pages back out as images. PDF files are stored locally (Section 6) and are only shared or exported when you choose to do so (Section 13). No evidence was found of PDFs being uploaded to any server.</p>
+  </section>
+
+  <section id="s10">
+    <h2>10. OCR Processing</h2>
+    <p>The OCR tool extracts text from an image you capture or pick, then lets you copy that text to your clipboard for use elsewhere. This uses a bundled Google on-device text-recognition component (Section 14). Based on the audit and that component's own published behavior, recognition happens on your device; the image and extracted text are not sent off-device by this feature. Copying text to the clipboard is a standard Android action performed at your request.</p>
+  </section>
+
+  <section id="s11">
+    <h2>11. QR Scanner</h2>
+    <p>The QR scanner uses your device's camera to read QR codes in real time and keeps a local history of what you've scanned so you can revisit it later (clearable in Settings). Two behaviors worth calling out specifically:</p>
+    <ul>
+      <li><strong>If a scanned code contains a web link</strong>, the App can recognize this locally so it can offer to open it — this is a plain text check performed on your device, not a network lookup.</li>
+      <li><strong>If a scanned code is a "Wi-Fi QR code"</strong> (encoding a network name and password), the App can use that information, on-device, to configure and connect your phone to that Wi-Fi network via Android's system Wi-Fi APIs. The credentials are used locally to join the network and are not transmitted by the App to any external server.</li>
+    </ul>
+    <p>Because scan history is stored locally, it may include the text content of whatever you scan (which could itself be sensitive, e.g., a Wi-Fi password or a personal QR code) — you can clear this history at any time in Settings.</p>
+  </section>
+
+  <section id="s12">
+    <h2>12. Barcode Scanner</h2>
+    <p>Standard 1D/2D barcodes (in addition to QR codes) are read by the same in-app scanner described in Section 11, using the same camera pipeline and the same on-device recognition component described in Section 14. Everything in Section 11 about local processing and history applies equally here.</p>
+  </section>
+
+  <section id="s13">
+    <h2>13. File Access</h2>
+    <p>The App manages files it creates in its own app-specific storage area (Section 6) and uses Android's <code>FileProvider</code> mechanism to share files safely with other apps — for example, when you tap "Share" on a scanned document to send it via email, messaging, or another app. This is a secure, standard Android pattern: it grants the receiving app temporary, limited access to only the specific file you chose to share, rather than exposing your files broadly. You can also rename or delete files directly in the App's file manager.</p>
+  </section>
+
+  <section id="s14">
+    <h2>14. Third-Party SDKs</h2>
+    <p>The audit's automated SDK scanner did not detect any third-party libraries, which we determined to be a tool limitation rather than an accurate finding — cross-referencing the app's compiled manifest data against the automated report surfaced components that the scanner missed. Based on that cross-referenced manifest evidence, the App bundles the following Google-provided components:</p>
+    <ul>
+      <li><strong>Google Play services</strong> (base components) — the common Android library that Google features build on.</li>
+      <li><strong>Google ML Kit — Document Scanner</strong> — powers the guided document/ID scanning screen.</li>
+      <li><strong>Google ML Kit — Barcode Scanning</strong> — powers QR/barcode decoding.</li>
+      <li><strong>Google ML Kit — Text Recognition</strong> — powers the OCR feature.</li>
+    </ul>
+    <p>No evidence was found of advertising SDKs, analytics SDKs, crash-reporting SDKs, or any other third-party (non-Google) library. These Google components operate under Google's own privacy terms; per Google's current published documentation, they process images on-device and do not send your scanned content to Google's servers for the recognition task itself. We encourage you to review Google's ML Kit terms directly if you'd like more detail: <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">developers.google.com/ml-kit/terms</a></p>
+  </section>
+
+  <section id="s15">
+    <h2>15. Advertising</h2>
+    <p><strong>Not detected from audit.</strong> No advertising SDK, ad-related permission, or ad-serving code was found anywhere in the audit. Nexu Scanner shows no evidence of displaying ads.</p>
+  </section>
+
+  <section id="s16">
+    <h2>16. Analytics</h2>
+    <p><strong>Not detected from audit.</strong> No analytics SDK (such as Firebase Analytics, Google Analytics, or similar), and no crash-reporting SDK (such as Crashlytics), was found. (Note: the bundled Google ML Kit components internally reference a Firebase "component registrar" class as part of how ML Kit initializes itself — this is internal plumbing left over from ML Kit's engineering history, not an indication that Firebase Analytics or any Firebase data product is present or in use.)</p>
+  </section>
+
+  <section id="s17">
+    <h2>17. Data Sharing</h2>
+    <p>We do not sell your data. We do not share your photos, files, scan history, or extracted text with third parties. No code path was found that transmits App content to any external destination. The only outbound connections your device may make in relation to this App are: (a) the standard, Google-operated model/update traffic of the bundled ML Kit components described in Section 14, and (b) if you use the "Share" feature, whatever app or service you personally choose to send a file to at that moment — that sharing is your own action, directed by you, to a destination you pick.</p>
+  </section>
+
+  <section id="s18">
+    <h2>18. Data Retention</h2>
+    <ul>
+      <li>Scan history, settings, and locally stored files are retained on your device until you delete them yourself (individually, via the in-app "clear" controls, or by clearing/uninstalling the App).</li>
+      <li>We do not retain any of your data on our own servers, because no evidence was found that any of your content leaves your device to reach a server we control.</li>
+    </ul>
+  </section>
+
+  <section id="s19">
+    <h2>19. User Rights</h2>
+    <p>Because your content stays on your device, you are already in direct control of it. You can, at any time:</p>
+    <ul>
+      <li>View, rename, delete, or share any file through the App's file manager.</li>
+      <li>Clear your QR/barcode scan history from Settings.</li>
+      <li>Clear all App data from Settings, or from Android's own App Info screen.</li>
+      <li>Uninstall the App to remove everything associated with it.</li>
+    </ul>
+    <p>If you are located somewhere with a specific data-protection law (such as the GDPR or CCPA/CPRA) that gives you formal rights to access, correct, or request deletion of personal data, you can exercise those rights using the controls above, since we do not hold a separate copy of your data to action a request against.</p>
+  </section>
+
+  <section id="s20">
+    <h2>20. Delete Data</h2>
+    <p>To delete your data:</p>
+    <ol>
+      <li><strong>Individual files:</strong> open the App's file list, select a file, and choose Delete.</li>
+      <li><strong>Scan history:</strong> go to Settings and use the clear-history option.</li>
+      <li><strong>Everything at once:</strong> go to Settings and use "Clear All," or go to Android Settings → Apps → Nexu Scanner → Storage → Clear Data.</li>
+      <li><strong>Complete removal:</strong> uninstall the App.</li>
+    </ol>
+  </section>
+
+  <section id="s21">
+    <h2>21. Security</h2>
+    <p>The App stores your files within Android's app-sandboxed storage, which other apps cannot access directly, and uses <code>FileProvider</code> (Section 13) rather than raw file paths when sharing content, which avoids exposing your files more broadly than necessary. No evidence was found of additional encryption applied on top of standard Android device storage (for example, no database-encryption library was found bundled with the App) — your data's protection at rest relies on your device's own security (such as your screen lock and Android's standard storage protections). We recommend keeping your device's screen lock enabled for an added layer of protection.</p>
+  </section>
+
+  <section id="s22">
+    <h2>22. Children's Privacy</h2>
+    <p><strong>Not detected from audit.</strong> The audit reports did not include information about the App's intended age range, content rating, or whether it participates in Google Play's Families program — this is a business decision for the developer to declare in Play Console, not something visible in code. Based purely on what the audit found, the App does not knowingly collect personal information from anyone, including children, since no personal-information collection of any kind was found. If you believe a child has provided personal information through this App, please contact us using the details in Section 24 so we can investigate.</p>
+  </section>
+
+  <section id="s23">
+    <h2>23. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy if the App's features or data practices change. We will revise the "Last updated" date at the top of this page when we do. We encourage you to review this page periodically. Continued use of the App after a change constitutes acceptance of the updated policy.</p>
+  </section>
+
+  <section id="s24">
+    <h2>24. Contact Information</h2>
+    <p>If you have questions about this Privacy Policy or how Nexu Scanner handles data, please contact us at:</p>
+    <div class="app-meta">
+      <div><strong>Developer / Company name:</strong> <span class="need-edit">[Insert developer or company name]</span></div>
+      <div><strong>Contact email:</strong> <span class="need-edit">[Insert support/contact email address]</span></div>
+      <div><strong>Website:</strong> <span class="need-edit">[Insert website URL, if applicable]</span></div>
+    </div>
+    <p style="font-size:14px;color:var(--ink-soft);"><em>These contact fields must be filled in before publishing — Google Play requires a working contact method in this policy.</em></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Nexu Scanner Privacy Policy · Generated from a technical audit of the application's source code, manifest, and permissions.</p>
+</footer>
+
+</body>
+</html>
